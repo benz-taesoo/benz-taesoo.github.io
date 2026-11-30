@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>김태수 과장 | 메르세데스-벤츠 HS효성 더클래스 구리전시장</title>
-<meta name="description" content="메르세데스-벤츠 공식딜러 김태수 과장 모바일 명함. 이달 프로모션, 실구매가 계산, 견적 · 시승 상담.">
+<meta name="description" content="메르세데스-벤츠 공식딜러 김태수 과장 모바일 명함. 차종별 가격·옵션 확인, 최신 견적·시승 문의.">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="김태수 과장 · 메르세데스-벤츠 HS효성 더클래스 구리전시장">
-<meta property="og:description" content="명함과 연락처 저장, 이달 혜택 · 실구매가 계산 · 견적 상담 바로가기">
+<meta property="og:description" content="연락처 저장, 차종별 가격·옵션 확인, 최신 견적 문의">
 <meta property="og:image" content="https://benz-taesoo.github.io/img/card-og.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:url" content="https://benz-taesoo.github.io/card.html">
@@ -80,7 +80,7 @@ textarea{width:100%;min-height:200px;resize:vertical;border-radius:12px;border:1
   </section>
 
   <p class="sec-t">바로가기</p>
-  <a class="btn b-main" href="https://benz-taesoo.github.io/">이달 혜택 · 실구매가 계산 · 견적 보기</a>
+  <a class="btn b-main" href="https://benz-taesoo.github.io/">차종별 가격·옵션 확인 · 최신 견적 문의</a>
   <div class="g2">
     <a class="btn b-l" href="tel:01090917089">전화하기</a>
     <a class="btn b-k" href="https://open.kakao.com/o/sOzF0QQh">카톡 상담</a>
@@ -101,7 +101,7 @@ textarea{width:100%;min-height:200px;resize:vertical;border-radius:12px;border:1
   function withTo(u,n){n=(n||'').replace(/\s+/g,'');return n?u+(u.indexOf('?')<0?'?':'&')+'to='+n.replace(/[&#?%]/g,''):u}  // 한글 그대로 (문자에서 잘려도 기본 페이지로 열림)
   function build(n){
     var hi=n?n+' 고객님, 안녕하세요.\n메르세데스-벤츠 HS효성 더클래스 구리전시장 김태수 과장입니다.':'안녕하세요, 메르세데스-벤츠 HS효성 더클래스 구리전시장 김태수 과장입니다.';
-    return hi+'\n\n이달 프로모션과 실구매가 계산, 차종별 옵션 · 색상을 아래 홈페이지에서 바로 확인하실 수 있습니다.\n'+withTo(BASE,n)+'\n\n연락처 저장 · 모바일 명함\n'+withTo(CARD,n)+'\n\n궁금하신 점은 언제든 편하게 연락 주세요.\n김태수 010-9091-7089';
+    return hi+'\n\n차종별 가격과 옵션·색상은 아래 홈페이지에서 확인하실 수 있습니다. 최신 견적이나 시승이 궁금하시면 편하게 연락 주세요.\n'+withTo(BASE,n)+'\n\n연락처 저장 · 모바일 명함\n'+withTo(CARD,n)+'\n\n궁금하신 점은 언제든 편하게 연락 주세요.\n김태수 010-9091-7089';
   }
   msg.value=build('');
   toIn.addEventListener('input',function(){msg.value=build(clean(toIn.value))});
