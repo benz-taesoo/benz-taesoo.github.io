@@ -1,0 +1,25 @@
+# 홈페이지가 새로 배포될 때마다 네이버(및 IndexNow 참여 검색엔진)에 바뀐 주소를 알려 빨리 수집되게 함
+name: IndexNow 알림 (네이버 · 빙)
+on:
+  workflow_run:
+    workflows: ["pages-build-deployment"]
+    types: [completed]
+  workflow_dispatch:
+jobs:
+  ping:
+    if: ${{ github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: 사이트맵의 주소를 IndexNow로 제출
+        env:
+          KEY: "016610e7a8eb8f4c375c3f1f388e721b"
+          HOST: "benz-taesoo.github.io"
+        run: |
+          URLS=$(grep -o '<loc>[^<]*</loc>' sitemap.xml | sed 's#</\?loc>##g' | python3 -c 'import sys,json;print(json.dumps([l.strip() for l in sys.stdin if l.strip()]))')
+          BODY=$(python3 -c "import json,os;print(json.dumps({'host':os.environ['HOST'],'key':os.environ['KEY'],'keyLocation':'https://'+os.environ['HOST']+'/'+os.environ['KEY']+'.txt','urlList':json.loads('''$URLS''')}))")
+          echo "$BODY" | python3 -c 'import sys,json;d=json.load(sys.stdin);print(len(d["urlList"]),"URLs")'
+          for EP in https://searchadvisor.naver.com/indexnow https://api.indexnow.org/indexnow; do
+            CODE=$(curl -s -o resp.txt -w '%{http_code}' -X POST "$EP" -H 'Content-Type: application/json; charset=utf-8' --data "$BODY")
+            echo "$EP -> HTTP $CODE"; cat resp.txt; echo
+          done
