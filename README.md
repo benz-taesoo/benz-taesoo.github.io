@@ -1,6 +1,10 @@
-# benz-taesoo.github.io
+# benz-taesoo.co.kr
 
 벤츠 공식딜러 김태수(HS효성 더클래스 구리전시장) 상담 페이지.
+
+## 도메인
+- 사이트 주소: https://benz-taesoo.co.kr (저장소의 `CNAME` 파일로 GitHub Pages 사용자 지정 도메인 연결)
+- 예전 주소 https://benz-taesoo.github.io 는 GitHub Pages가 새 주소로 자동으로 넘겨 줍니다.
 
 ## 올리는 방법 (GitHub Pages)
 1. GitHub에 `benz-taesoo` 계정으로 로그인합니다. (계정명에는 밑줄을 쓸 수 없어 하이픈으로 정했습니다.)

@@ -4,4 +4,4 @@ Allow: /
 User-agent: Yeti
 Allow: /
 
-Sitemap: https://benz-taesoo.github.io/sitemap.xml
+Sitemap: https://benz-taesoo.co.kr/sitemap.xml
