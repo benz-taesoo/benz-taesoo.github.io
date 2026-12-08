@@ -348,6 +348,22 @@ header .wrap{max-width:1360px}
 .intro .in-br{display:none}
 @media(max-width:600px){.intro .in-br{display:inline}}
 
+/* 임직원 가족 명의 인정 범위 */
+.fam{margin-top:24px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px 28px;display:grid;gap:14px}
+.fam h3{margin:0;font-size:20px}
+.fam-sub{margin:0;color:var(--sub);font-size:16px;line-height:1.65}
+.fam-sub b{color:var(--ink)}
+.fam-map{display:grid;grid-template-columns:minmax(0,1fr) 150px minmax(0,1fr);gap:14px;align-items:center}
+.fam-me{display:grid;place-items:center;gap:2px;min-height:120px;border-radius:16px;background:#0070c9;color:#fff;text-align:center;padding:12px}
+.fam-me b{font-size:19px}.fam-me small{font-size:14px;opacity:.85}
+.fam-g{display:grid;gap:8px;background:var(--bg);border-radius:14px;padding:16px}
+.fam-l{font-size:14px;font-weight:700;color:var(--sub)}
+.fam-c{display:flex;flex-wrap:wrap;gap:8px}
+.fam-c span{display:inline-flex;align-items:center;min-height:38px;padding:0 14px;border-radius:19px;background:#fff;border:1px solid #c9ddf2;font-weight:700;font-size:16px}
+.fam-note{margin:0;padding-left:20px;display:grid;gap:4px;font-size:15.5px;line-height:1.6;color:var(--sub)}
+.fam-note b{color:var(--ink)}
+@media(max-width:700px){.fam{padding:20px 16px}.fam-map{grid-template-columns:minmax(0,1fr)}.fam-me{min-height:0;grid-auto-flow:column;justify-content:center;gap:10px;padding:14px}}
+
 /* ===== 아이패드 · 태블릿 최적화 ===== */
 .bar{-webkit-backdrop-filter:blur(8px)}
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
@@ -433,6 +449,7 @@ dialog#md:not([open]){display:none}dialog#md[open]{position:fixed;inset:0;margin
 .sx-pill{display:inline-flex;align-items:center;gap:10px;justify-self:start;padding:10px 18px;border-radius:24px;background:#0070c9;color:#fff;text-decoration:none;font-size:16px;font-weight:500;line-height:1.35}
 .sx-pill b{flex-shrink:0;font-weight:800;padding:2px 8px;border-radius:10px;background:#fff;color:#0a5aa8;font-size:14px;white-space:nowrap}
 .sx-pill:hover{background:#0a5aa8}
+.sx-find{border-color:#7fbfff;color:#cfe5ff}
 .sx{background:linear-gradient(180deg,#eaf3fc 0%,#f6f9fd 100%);border-bottom:1px solid var(--line)}
 .sx-top{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:40px;align-items:center;margin-bottom:36px}
 .sx-k{display:inline-block;font-size:16px;font-weight:800;color:#0a5aa8;letter-spacing:.01em}
@@ -477,7 +494,7 @@ dialog#md:not([open]){display:none}dialog#md[open]{position:fixed;inset:0;margin
       <div class="price"><span style="font-size:20px;color:#c9cbd0">E 200 EXCLUSIVE 정가</span><span class="strike" style="font-size:20px">7,750만원</span></div>
       <div class="row"><span class="tag">현금 14%</span><span class="tag">벤츠 금융 이용 시 +4%</span><span class="tag">24개월 무이자</span></div>
       <p class="note">27년식 E 200 EXCLUSIVE 기준입니다. 벤츠를 타고 계시면 재구매 +1%, 타던 차를 매각하면 +1%가 더해집니다.</p>
-      <div class="row" style="margin-top:4px"><a class="btn blue" href="https://open.kakao.com/o/sOzF0QQh">이 조건으로 견적 받기</a><a class="btn ghost" href="#calc">내 실구매가 계산하기</a></div>
+      <div class="row" style="margin-top:4px"><a class="btn blue" href="https://open.kakao.com/o/sOzF0QQh">이 조건으로 견적 받기</a><a class="btn ghost" href="#calc">내 실구매가 계산하기</a><a class="btn ghost sx-find" href="#partner" data-ptgo>우리 회사 임직원 혜택 조회</a></div>
     </div>
     <div data-nov-closed data-nomonth style="display:grid;gap:22px">
       <h1 class="kicker">벤츠 구리전시장 김태수 과장</h1>
@@ -528,6 +545,7 @@ dialog#md:not([open]){display:none}dialog#md[open]{position:fixed;inset:0;margin
     <li>할인 후 가격은 12월 현금 할인과 벤츠 금융 할인, 그룹사 7%를 모두 더한 금액입니다. 재구매 · 트레이드인 혜택이 있으시면 더 낮아집니다.</li>
     <li>2026년 12월 7일부터 12월 31일까지 판매 등록된 차량에 적용되며, 준비된 규모가 소진되면 일찍 끝날 수 있습니다.</li>
     <li>시승차 등 일부 특수 차량은 제외됩니다. 일렉트릭 GLC는 대상이 아닙니다.</li>
+    <li>임직원 본인뿐 아니라 배우자 · 부모 · 자녀 등 직계 가족 명의(공동 · 단독)로도 구매하실 수 있습니다. <a href="#fam">가족 명의 인정 범위 보기</a></li>
     <li>여섯 그룹 외 제휴 회사 임직원께는 기존 제휴 할인율이 적용됩니다. <a href="#partner">우리 회사 제휴 여부 찾기</a></li>
   </ul>
   <div class="row sx-cta">
@@ -630,6 +648,20 @@ dialog#md:not([open]){display:none}dialog#md[open]{position:fixed;inset:0;margin
       <button type="button" class="btn blue" id="pt-ask-none">적용 여부 문의하기</button>
     </div>
     <p class="fine pt-fine">2026년 메르세데스-벤츠 코리아 법인 임직원 프로그램(RoF) 체결 현황 기준입니다. 재직 · 회원 확인(재직증명서, 회원증 등)이 필요하고, 할인 조건은 회사와 차종에 따라 다르며 상담 시 확정해 드립니다.<span data-nov-offer> 12월 특별 대상 계열사는 공정거래위원회 2026년 5월 공개 기업집단 명단 기준입니다.</span></p>
+  </div>
+  <div class="fam" id="fam">
+    <h3>가족 명의로도 임직원 혜택을 받으실 수 있어요</h3>
+    <p class="fam-sub">임직원 본인 명의뿐 아니라, 아래 직계 가족 범위 안에서는 <b>본인과 가족의 공동명의</b> 또는 <b>가족 단독명의</b>로 구매하셔도 임직원 할인이 적용됩니다.</p>
+    <div class="fam-map" aria-label="가족 명의 인정 범위">
+      <div class="fam-g"><span class="fam-l">임직원 쪽 가족</span><div class="fam-c"><span>부모</span><span>형제 · 자매</span><span>자녀</span></div></div>
+      <div class="fam-me"><b>임직원 본인</b><small>재직 중</small></div>
+      <div class="fam-g"><span class="fam-l">배우자 쪽 가족</span><div class="fam-c"><span>배우자</span><span>배우자의 부모</span><span>배우자의 형제 · 자매</span></div></div>
+    </div>
+    <ul class="fam-note">
+      <li>위에 적힌 가족만 해당됩니다.</li>
+      <li>공동명의 · 가족 단독명의로 구매하시면 <b>6개월(180일) 동안 차량을 보유</b>하셔야 합니다.</li>
+      <li>구매 시 <b>재직증명서</b>와 <b>가족관계증명서</b>가 필요합니다.</li>
+    </ul>
   </div>
 </div></section>
 
@@ -1031,6 +1063,7 @@ let tm; q.addEventListener('input',()=>{clearTimeout(tm);tm=setTimeout(run,80)})
 clr.addEventListener('click',()=>{q.value='';run();q.focus()});
 chips.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;q.value=b.getAttribute('aria-pressed')==='true'?'':b.textContent;run()});
 list.addEventListener('click',e=>{const b=e.target.closest('[data-pt]');if(b)openConsult(null,`제휴사 임직원 조건 문의: ${b.dataset.pt}`)});
+document.querySelectorAll('[data-ptgo]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();$('partner').scrollIntoView({behavior:'smooth'});setTimeout(()=>q.focus({preventScroll:true}),450)}));
 $('pt-ask-none').addEventListener('click',()=>openConsult(null,`제휴사 적용 여부 문의: ${q.value.trim()}`));
 }
 
